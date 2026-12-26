@@ -13,10 +13,16 @@
 ### Getting started
 
 1. Tap the **globe**. Choose **Game edition** (EN, KR, JP or TW) and **Display language** independently. New installations start in English. Existing Korean saves stay under KR. Cat and banner names follow the game edition.
-2. In **Data**, tap **Check for updates online**, review the dates and tap **Apply & save**. This updates only the selected edition. The saved data works offline. To update the app itself, install the latest APK.
+2. In **Data**, tap **Check for updates online**, review the dates and tap **Apply & save**. This updates only the selected edition. The saved data works offline. App updates are explained below.
 3. Choose a banner. Enter a seed, paste a matching Godfat track URL, or use **Find seed from past rolls** with 7–10 consecutive rolls from one banner. Tap **Predict**. Seed 1 is an example.
 4. In **A/B tracks**, tap a slot for other banners running at the same time, cost and next position. The guarantee is shown beside the starting slot. After rolling in the game, check the final result and use the arrow to advance your seed.
 5. In **Collection**, check a cat once for every banner in that edition. In **Routes**, choose several targets or **Most new cats**. Target searches default to 500 rows. Compare early opportunities with routes that use fewer Platinum and Legend Tickets. Set a wallet to see shortfalls.
+
+### Updating the Android app
+
+**On 2.6.0 or earlier?** Install the APK above over your current app once. From 2.7.0, Nyanko Seed Note checks GitHub for the latest stable release at launch. Tap **Download and install** or **Later**. Only release information is requested automatically. The APK download starts when you tap.
+
+If prompted, choose **Open install settings**, allow installation from this app, then return and confirm **Update** in Android. The app checks the file size, SHA-256, package name, version and signing certificate before handing it to Android. Keep the old app installed to retain your records. To check manually or turn off startup checks, open **Data → App update**. You can still use the app offline.
 
 **Schedules and privacy.** Each series shows its latest run. **Live** shows the currently available pool. Future dates and returning banners may change. Check the game before spending resources. Seeds, collections, targets and wallets stay on your device. Online updates request public data from [Godfat’s repository][source].
 
@@ -31,10 +37,16 @@ Android 8.0 이상에서 **[안드로이드 APK 다운로드][apk]** 후 설치�
 ### 처음 사용하기
 
 1. 상단 **지구본**을 눌러 **Game edition**에서 게임 판본을, **Display language**에서 한국어를 선택한 뒤 **Apply settings**를 누르세요. 새 설치의 기본값은 영어입니다. 기존 한국판 기록은 KR에 유지되고, 캐릭터명과 배너명은 게임 판본을 따릅니다.
-2. **데이터 관리 → 온라인 업데이트 확인**에서 일정을 검토한 뒤 **적용하고 자동 저장**을 누르세요. 선택한 판본만 갱신되며 다음 실행부터 오프라인에서도 쓸 수 있습니다. 앱 자체는 최신 APK로 업데이트하세요.
+2. **데이터 관리 → 온라인 업데이트 확인**에서 일정을 검토한 뒤 **적용하고 자동 저장**을 누르세요. 선택한 판본만 갱신되며 다음 실행부터 오프라인에서도 쓸 수 있습니다. 앱 자체의 업데이트 방법은 아래에 있습니다.
 3. 배너를 선택하고 시드 숫자나 같은 판본의 Godfat 주소를 입력한 뒤 **예측하기**를 누르세요. 시드를 모르면 같은 배너에서 연속으로 뽑은 7~10개로 **뽑기 기록으로 시드 찾기**를 이용하세요. 시드 1은 예시입니다.
 4. **A/B 배열**의 칸을 누르면 같은 시기의 다른 배너 결과, 비용과 다음 위치가 나옵니다. 확정 결과는 묶음을 시작하는 칸 옆에서 확인하세요. 게임에서 뽑은 뒤에는 마지막 결과를 대조하고 화살표로 다음 시드를 적용하세요.
 5. **보유 캐릭터**에서 체크하면 해당 판본의 모든 배너에 반영됩니다. **경로 찾기**에서 여러 목표나 **미보유 최대 획득**을 선택하세요. 목표 검색은 기본 500행입니다. 빠르게 얻는 경로와 플래티넘·레전드 티켓을 아끼는 경로를 비교하고 재화를 입력해 부족량을 확인하세요.
+
+### 안드로이드 앱 업데이트
+
+**2.6.0 이하에서는** 위의 APK를 한 번 직접 받아 기존 앱 위에 설치하세요. 2.7.0부터는 실행할 때 GitHub의 최신 정식 버전을 확인합니다. 새 버전 안내에서 **다운로드 및 설치** 또는 **나중에**를 선택하세요. 자동으로 받는 정보는 릴리스 정보뿐입니다. APK는 버튼을 누른 뒤에 받습니다.
+
+설치 허용 안내가 나오면 **설치 허용 설정**을 눌러 이 앱에서의 설치를 허용하고 돌아오세요. Android 설치 창에서 **업데이트**를 누릅니다. 앱은 파일 크기, SHA-256, 패키지 이름, 버전과 서명 인증서를 확인한 뒤 설치 창을 엽니다. 기록을 보존하려면 기존 앱을 지우지 마세요. **데이터 관리 → 앱 업데이트**에서 수동으로 다시 확인하거나 시작 시 자동 확인을 끌 수 있습니다. 오프라인에서도 기존 기능을 이용할 수 있습니다.
 
 **일정과 개인정보**　시리즈별 최신 일정만 표시하고 **진행**에서는 지금 열려 있는 명단을 보여줍니다. 예정 일정과 복각 명단은 바뀔 수 있으니 실제 뽑기 전 게임 공지를 확인하세요. 시드·보유 목록·목표·재화는 기기에 저장되며, 온라인 갱신 시 [Godfat 공개 저장소][source]의 자료를 읽습니다.
 
@@ -49,10 +61,16 @@ Android 8.0以降で **[APKをダウンロード][apk]** してインストー�
 ### 使い始めるには
 
 1. 上部の **地球ボタン** で **Game edition** をJPなどのゲーム版に、**Display language** を日本語に設定し、**Apply settings** を押します。新規インストール時は英語です。韓国版の既存データはKRに残ります。キャラ名とガチャ名はゲーム版に従います。
-2. **データ → オンライン更新を確認** で日程を確認し、**適用して保存** を押します。選択した版だけが更新され、次回からオフラインで使えます。アプリ本体の更新には最新APKを使います。
+2. **データ → オンライン更新を確認** で日程を確認し、**適用して保存** を押します。選択した版だけが更新され、次回からオフラインで使えます。アプリ本体の更新方法は下記をご覧ください。
 3. ガチャを選び、シードの数字か同じ版のGodfat予測表URLを入力して **予測する** を押します。不明なら **履歴からシードを探す** で同じガチャの連続した7〜10体を入力します。シード1はサンプルです。
 4. **A/B 配列** のマスを押すと、同時開催のガチャの結果、費用、次の位置を確認できます。確定結果は開始位置の横に表示されます。実際に引いて最後の結果を確認してから、矢印で次のシードを適用してください。
 5. **所持キャラ** のチェックは同じ版の全ガチャに反映されます。**ルート検索** では複数の目標か **未所持を最多獲得** を選びます。目標検索の標準は500行です。早く獲得するルートとプラチナ・レジェンドチケットを節約するルートを比べ、所持数を入力して不足分を確認できます。
+
+### Android アプリの更新
+
+**2.6.0 以前の方は** 上記の APK で一度だけ上書き更新してください。2.7.0 以降は起動時に GitHub の最新の正式版を確認します。通知で **ダウンロードして更新** または **後で** を選びます。自動取得するのはリリース情報のみです。APK のダウンロードはボタンを押すと始まります。
+
+許可が必要な場合は **インストール許可の設定** でこのアプリからのインストールを許可して戻り、Android の画面で **更新** を選びます。ファイルサイズ、SHA-256、パッケージ名、バージョン、署名証明書を検証してからインストール画面を開きます。記録を引き継ぐには、現在のアプリを削除しないでください。**データ → アプリの更新** で手動確認や起動時の確認の停止ができます。オフラインでも利用できます。
 
 **日程とプライバシー**　各シリーズの最新日程を表示します。**開催中** では今引ける内容を確認できます。予定や復刻時のラインナップは変わる場合があります。引く前にゲーム内のお知らせを確認してください。シード、所持キャラ、目標、所持数は端末に保存し、オンライン更新時は[Godfatの公開リポジトリ][source]からデータを取得します。
 
@@ -67,10 +85,16 @@ Android 8.0以降で **[APKをダウンロード][apk]** してインストー�
 ### 開始使用
 
 1. 點選上方的 **地球圖示**，在 **Game edition** 選擇 TW 或其他遊戲版本，在 **Display language** 選擇繁體中文，再按 **Apply settings**。首次安裝預設為英文，原有韓版紀錄會保留於 KR。角色及轉蛋名稱依遊戲版本顯示。
-2. 在 **資料 → 線上檢查更新** 預覽日程，再按 **套用並儲存**。只會更新所選版本，之後離線也能使用。更新應用程式本身請安裝最新 APK。
+2. 在 **資料 → 線上檢查更新** 預覽日程，再按 **套用並儲存**。只會更新所選版本，之後離線也能使用。應用程式本身的更新方式請見下方說明。
 3. 選擇轉蛋，輸入種子碼或貼上相同版本的 Godfat 預測表網址，再按 **開始預測**。若不知道種子碼，可在 **依抽取紀錄找種子碼** 輸入同一轉蛋連續抽出的 7～10 個角色。種子碼 1 是範例。
 4. 點選 **A/B 序列** 的格子，可查看同期其他轉蛋的結果、成本及下一格。必中結果顯示在起始格旁。在遊戲實際抽取並比對最後結果後，按箭頭套用下個種子碼。
 5. 在 **持有角色** 勾選一次即可同步至同版本所有轉蛋。於 **路線搜尋** 複選目標或選擇 **最多新角色**。目標搜尋預設 500 列，可比較最早取得及節省白金券、傳說券的路線，輸入資源後還能查看差額。
+
+### 更新 Android 應用程式
+
+**使用 2.6.0 或更早版本時**，請先手動下載上方 APK 並覆蓋安裝一次。從 2.7.0 起，啟動時會向 GitHub 查詢最新正式版。看到提示時可選擇 **下載並安裝** 或 **稍後**。自動檢查只取得發行資訊，點選下載後才會取得 APK。
+
+若需授權，請按 **開啟安裝設定**，允許從本應用程式安裝，返回後在 Android 畫面按 **更新**。程式會先檢查檔案大小、SHA-256、套件名稱、版本及簽署憑證，再開啟安裝畫面。請勿移除現有應用程式，以免遺失紀錄。可在 **資料 → 應用程式更新** 手動檢查或關閉啟動時自動檢查功能。離線時仍可使用。
 
 **日程與隱私**　每個系列只列出最新一期，**進行中** 可查看目前開放的陣容。預定時間與復刻陣容可能變更，抽取前請先查看遊戲內公告。種子碼、持有角色、目標及資源皆儲存在裝置上，線上更新會從 [Godfat 公開儲存庫][source] 讀取資料。
 
