@@ -1,24 +1,88 @@
-# 냥코 시드노트 · 한국판
+# Nyanko Seed Note
 
-한국판 냥코대전쟁에서 원하는 캐릭터를 얻으려면 어떻게 뽑아야 할까요? A/B 배열에서 획득 위치를 찾고, 빠르게 얻는 경로와 플래티넘·레전드 티켓을 아끼는 경로를 비교할 수 있습니다.
+[English](#english)　·　[한국어](#한국어)　·　[日本語](#日本語)　·　[繁體中文](#繁體中文)
 
-**[안드로이드 APK 다운로드](https://github.com/FrozenGnome/nyanko-seed-note/releases/latest/download/nyanko-seed.apk)**　·　[최신 버전 안내](https://github.com/FrozenGnome/nyanko-seed-note/releases/latest)　·　[사용 후기 및 오류 제보](https://github.com/FrozenGnome/nyanko-seed-note/issues/new?body=%EC%95%B1%20%EB%B2%84%EC%A0%84%EA%B3%BC%20Android%20%EB%B2%84%EC%A0%84%0A%0A%EC%82%AC%EC%9A%A9%ED%95%9C%20%EA%B8%B0%EB%8A%A5%EA%B3%BC%20%EC%88%9C%EC%84%9C%0A%0A%EA%B8%B0%EB%8C%80%ED%96%88%EB%8D%98%20%EA%B2%B0%EA%B3%BC%EC%99%80%20%EC%8B%A4%EC%A0%9C%20%EA%B2%B0%EA%B3%BC%20%EB%98%90%EB%8A%94%20%EA%B0%9C%EC%84%A0%20%EC%9D%98%EA%B2%AC%0A%0A%E2%80%BB%20%EA%B3%B5%EA%B0%9C%20%EA%B2%8C%EC%8B%9C%ED%8C%90%EC%9E%85%EB%8B%88%EB%8B%A4.%20%EA%B3%84%EC%A0%95%20%EC%A0%95%EB%B3%B4%2C%20%EB%AC%B8%EC%9D%98%20%EC%BD%94%EB%93%9C%2C%20%EA%B0%9C%EC%9D%B8%20%EC%8B%9C%EB%93%9C%EB%82%98%20%EB%B0%B1%EC%97%85%20%ED%8C%8C%EC%9D%BC%EC%9D%80%20%EC%98%AC%EB%A6%AC%EC%A7%80%20%EB%A7%88%EC%84%B8%EC%9A%94.)
+**[Download Android APK][apk]**　·　[Release notes][latest]　·　[Feedback][feedback]
 
-Android 8.0 이상에서 `nyanko-seed.apk`를 열어 설치하세요. 기존 사용자는 앱을 삭제하지 말고 업데이트하세요. 게임 계정 로그인 없이 사용할 수 있습니다.
+## English
 
-## 처음 써 보기
+**An unofficial, non-profit fan app for The Battle Cats.** Nyanko Seed Note is independent of PONOS and Godfat. It runs locally without a game login. You can compare A/B tracks, plan rolls and keep a collection for each game edition.
 
-1. **데이터 관리**에서 온라인 업데이트를 확인하고 최신 한국판 일정을 저장하세요. 저장한 자료는 오프라인에서도 사용할 수 있습니다.
-2. **배너 · 시드**에서 배너를 고른 뒤 시드를 입력하고 **예측하기**를 누르세요. 시드를 모르면 **뽑기 기록으로 시드 찾기**를 이용하세요.
-3. **A/B 배열**에서 칸을 눌러 같은 시기의 다른 배너 결과, 확정 뽑기와 다음 위치를 확인하세요.
-4. **경로 찾기**에서 목표를 여러 개 선택하거나 **미보유 최대 획득**을 선택하세요. 기본 검색 범위는 500행입니다. 보유 재화를 기록하면 가능한 경로와 부족한 재화가 구분됩니다.
+**[Download nyanko-seed.apk][apk]** for Android 8.0 or later. Install over your existing copy to keep saved data. Before uninstalling or clearing storage, back up your collection and record your seed and wallet separately.
 
-보유 캐릭터와 시드, 재화는 기기에 저장됩니다. 예측 결과는 배너 구성, 직전 레어, 할인 및 확정 조건에 따라 달라질 수 있습니다. 실제로 뽑기 전에 게임 내 행사 조건을 확인하세요.
+### Getting started
 
-## 사용해 보신 뒤
+1. Tap the **globe**. Choose **Game edition** (EN, KR, JP or TW) and **Display language** independently. New installations start in English. Existing Korean saves stay under KR. Cat and banner names follow the game edition.
+2. In **Data**, tap **Check for updates online**, review the dates and tap **Apply & save**. This updates only the selected edition. The saved data works offline. To update the app itself, install the latest APK.
+3. Choose a banner. Enter a seed, paste a matching Godfat track URL, or use **Find seed from past rolls** with 7–10 consecutive rolls from one banner. Tap **Predict**. Seed 1 is an example.
+4. In **A/B tracks**, tap a slot for other banners running at the same time, cost and next position. The guarantee is shown beside the starting slot. After rolling in the game, check the final result and use the arrow to advance your seed.
+5. In **Collection**, check a cat once for every banner in that edition. In **Routes**, choose several targets or **Most new cats**. Target searches default to 500 rows. Compare early opportunities with routes that use fewer Platinum and Legend Tickets. Set a wallet to see shortfalls.
 
-[의견 남기기](https://github.com/FrozenGnome/nyanko-seed-note/issues/new)에서 사용한 기능과 개선할 점을 알려 주세요. 오류가 있다면 앱 버전, Android 버전, 재현 순서와 예상했던 결과를 함께 적어 주세요. 공개 글에는 계정 정보, 문의 코드, 개인 시드와 백업 파일을 올리지 마세요.
+**Schedules and privacy.** Each series shows its latest run. **Live** shows the currently available pool. Future dates and returning banners may change. Check the game before spending resources. Seeds, collections, targets and wallets stay on your device. Online updates request public data from [Godfat’s repository][source].
+
+[Leave feedback or report a bug][feedback]. Include the app and Android versions, game edition, language, steps and expected result. Issues are public. Keep account details, inquiry codes, personal seeds and backups private.
+
+## 한국어
+
+**냥코대전쟁을 위한 비영리·비공식 팬 제작 앱입니다.** PONOS 및 Godfat과 독립적으로 제작했습니다. 게임 계정 로그인 없이 기기에서 A/B 배열을 비교하고, 뽑기 경로와 보유 캐릭터를 판본별로 관리할 수 있습니다.
+
+Android 8.0 이상에서 **[안드로이드 APK 다운로드][apk]** 후 설치하세요. 기존 앱 위에 업데이트하면 저장 기록이 유지됩니다. 앱을 삭제하거나 데이터를 지우기 전에는 보유 목록을 백업하고 시드와 재화를 따로 기록하세요.
+
+### 처음 사용하기
+
+1. 상단 **지구본**을 눌러 **Game edition**에서 게임 판본을, **Display language**에서 한국어를 선택한 뒤 **Apply settings**를 누르세요. 새 설치의 기본값은 영어입니다. 기존 한국판 기록은 KR에 유지되고, 캐릭터명과 배너명은 게임 판본을 따릅니다.
+2. **데이터 관리 → 온라인 업데이트 확인**에서 일정을 검토한 뒤 **적용하고 자동 저장**을 누르세요. 선택한 판본만 갱신되며 다음 실행부터 오프라인에서도 쓸 수 있습니다. 앱 자체는 최신 APK로 업데이트하세요.
+3. 배너를 선택하고 시드 숫자나 같은 판본의 Godfat 주소를 입력한 뒤 **예측하기**를 누르세요. 시드를 모르면 같은 배너에서 연속으로 뽑은 7~10개로 **뽑기 기록으로 시드 찾기**를 이용하세요. 시드 1은 예시입니다.
+4. **A/B 배열**의 칸을 누르면 같은 시기의 다른 배너 결과, 비용과 다음 위치가 나옵니다. 확정 결과는 묶음을 시작하는 칸 옆에서 확인하세요. 게임에서 뽑은 뒤에는 마지막 결과를 대조하고 화살표로 다음 시드를 적용하세요.
+5. **보유 캐릭터**에서 체크하면 해당 판본의 모든 배너에 반영됩니다. **경로 찾기**에서 여러 목표나 **미보유 최대 획득**을 선택하세요. 목표 검색은 기본 500행입니다. 빠르게 얻는 경로와 플래티넘·레전드 티켓을 아끼는 경로를 비교하고 재화를 입력해 부족량을 확인하세요.
+
+**일정과 개인정보**　시리즈별 최신 일정만 표시하고 **진행**에서는 지금 열려 있는 명단을 보여줍니다. 예정 일정과 복각 명단은 바뀔 수 있으니 실제 뽑기 전 게임 공지를 확인하세요. 시드·보유 목록·목표·재화는 기기에 저장되며, 온라인 갱신 시 [Godfat 공개 저장소][source]의 자료를 읽습니다.
+
+[의견 및 오류 제보][feedback]에 앱·Android 버전, 게임 판본, 화면 언어, 재현 순서와 기대한 결과를 적어 주세요. 공개 게시판이므로 계정 정보, 문의 코드, 개인 시드, 백업 파일은 올리지 마세요.
+
+## 日本語
+
+**「にゃんこ大戦争」のための非営利・非公式のファン制作アプリです。** PONOSおよびGodfatとは独立して制作しています。ゲームへのログインは不要です。端末上でA/B配列を比較し、ガチャのルートと所持キャラをゲーム版ごとに管理できます。
+
+Android 8.0以降で **[APKをダウンロード][apk]** してインストールしてください。保存データを引き継ぐには上書き更新してください。アンインストールやデータ消去の前に所持一覧をバックアップし、シードと所持数は別に控えてください。
+
+### 使い始めるには
+
+1. 上部の **地球ボタン** で **Game edition** をJPなどのゲーム版に、**Display language** を日本語に設定し、**Apply settings** を押します。新規インストール時は英語です。韓国版の既存データはKRに残ります。キャラ名とガチャ名はゲーム版に従います。
+2. **データ → オンライン更新を確認** で日程を確認し、**適用して保存** を押します。選択した版だけが更新され、次回からオフラインで使えます。アプリ本体の更新には最新APKを使います。
+3. ガチャを選び、シードの数字か同じ版のGodfat予測表URLを入力して **予測する** を押します。不明なら **履歴からシードを探す** で同じガチャの連続した7〜10体を入力します。シード1はサンプルです。
+4. **A/B 配列** のマスを押すと、同時開催のガチャの結果、費用、次の位置を確認できます。確定結果は開始位置の横に表示されます。実際に引いて最後の結果を確認してから、矢印で次のシードを適用してください。
+5. **所持キャラ** のチェックは同じ版の全ガチャに反映されます。**ルート検索** では複数の目標か **未所持を最多獲得** を選びます。目標検索の標準は500行です。早く獲得するルートとプラチナ・レジェンドチケットを節約するルートを比べ、所持数を入力して不足分を確認できます。
+
+**日程とプライバシー**　各シリーズの最新日程を表示します。**開催中** では今引ける内容を確認できます。予定や復刻時のラインナップは変わる場合があります。引く前にゲーム内のお知らせを確認してください。シード、所持キャラ、目標、所持数は端末に保存し、オンライン更新時は[Godfatの公開リポジトリ][source]からデータを取得します。
+
+[ご意見・不具合報告][feedback]にはアプリとAndroidのバージョン、ゲーム版、表示言語、再現手順、期待した結果をお書きください。公開されるため、アカウント情報、お問い合わせコード、個人のシード、バックアップは投稿しないでください。
+
+## 繁體中文
+
+**這是為《貓咪大戰爭》製作的非營利、非官方粉絲自製應用程式。** 本專案獨立於 PONOS 及 Godfat。無須登入遊戲即可在裝置上比較 A/B 序列、規劃轉蛋路線並分版本管理持有角色。
+
+請在 Android 8.0 以上的裝置 **[下載 APK][apk]** 並安裝。已有舊版時請直接覆蓋更新以保留紀錄。解除安裝或清除資料前，請先備份持有清單，另行記下種子碼與資源。
+
+### 開始使用
+
+1. 點選上方的 **地球圖示**，在 **Game edition** 選擇 TW 或其他遊戲版本，在 **Display language** 選擇繁體中文，再按 **Apply settings**。首次安裝預設為英文，原有韓版紀錄會保留於 KR。角色及轉蛋名稱依遊戲版本顯示。
+2. 在 **資料 → 線上檢查更新** 預覽日程，再按 **套用並儲存**。只會更新所選版本，之後離線也能使用。更新應用程式本身請安裝最新 APK。
+3. 選擇轉蛋，輸入種子碼或貼上相同版本的 Godfat 預測表網址，再按 **開始預測**。若不知道種子碼，可在 **依抽取紀錄找種子碼** 輸入同一轉蛋連續抽出的 7～10 個角色。種子碼 1 是範例。
+4. 點選 **A/B 序列** 的格子，可查看同期其他轉蛋的結果、成本及下一格。必中結果顯示在起始格旁。在遊戲實際抽取並比對最後結果後，按箭頭套用下個種子碼。
+5. 在 **持有角色** 勾選一次即可同步至同版本所有轉蛋。於 **路線搜尋** 複選目標或選擇 **最多新角色**。目標搜尋預設 500 列，可比較最早取得及節省白金券、傳說券的路線，輸入資源後還能查看差額。
+
+**日程與隱私**　每個系列只列出最新一期，**進行中** 可查看目前開放的陣容。預定時間與復刻陣容可能變更，抽取前請先查看遊戲內公告。種子碼、持有角色、目標及資源皆儲存在裝置上，線上更新會從 [Godfat 公開儲存庫][source] 讀取資料。
+
+[提供意見或回報錯誤][feedback] 時，請附上應用程式與 Android 版本、遊戲版本、介面語言、重現步驟及預期結果。這是公開討論區，請勿貼出帳號資料、詢問碼、個人種子碼或備份檔案。
 
 ---
 
-비공식 팬 도구입니다. 게임과 캐릭터의 권리는 PONOS Corporation에 있습니다. 한국판 뽑기 자료는 [battle-cats-rolls](https://gitlab.com/godfat/battle-cats-rolls) © 2018–2026 Lin Jen-Shin (godfat), Apache License 2.0을 바탕으로 재구성했습니다. 추가 출처와 라이선스 전문은 앱에서 확인할 수 있습니다.
+### Credits · 출처 · 出典 · 資料來源
+
+Game and characters © PONOS Corporation. Adapted data from [battle-cats-rolls][source] © 2018–2026 Lin Jen-Shin (godfat), [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The app includes the full license and source links.
+
+[apk]: https://github.com/FrozenGnome/nyanko-seed-note/releases/latest/download/nyanko-seed.apk
+[latest]: https://github.com/FrozenGnome/nyanko-seed-note/releases/latest
+[feedback]: https://github.com/FrozenGnome/nyanko-seed-note/issues/new
+[source]: https://gitlab.com/godfat/battle-cats-rolls
